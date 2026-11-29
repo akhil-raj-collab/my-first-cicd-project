@@ -1,0 +1,11 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "AWS CodeBuild started successfully!"
+      - echo "Building my first CI/CD project"
+
+artifacts:
+  files:
+    - index.html
